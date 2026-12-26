@@ -140,7 +140,7 @@
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
     "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
-    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.2/CrossfireGameLauncher-1.8.0-beta.2-win-x86.zip",
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.3/CrossfireGameLauncher-1.8.0-beta.3-win-x86.zip",
     "betaCodeSha256": "46bb5429812567f65d6be0a3adac93cb55781759f04afe0a6e047d824056abb7"
   },
   "pages": [
@@ -262,7 +262,7 @@
           "id": "beta-test",
           "heading": "Test the beta version",
           "paragraphs": [
-            "Launcher 1.8.0-beta.2 is a pre-release for testing. Enter your beta code below, download CrossfireGameLauncher-1.8.0-beta.2-win-x86.zip and extract it with 7-Zip; the code is the password. The file runs on 32-bit and 64-bit Windows.",
+            "Launcher 1.8.0-beta.3 is a pre-release for testing. Enter your beta code below, download CrossfireGameLauncher-1.8.0-beta.3-win-x86.zip and extract it with 7-Zip; the code is the password. The file runs on 32-bit and 64-bit Windows.",
             "Place GameLauncher.exe in the EXE folder of your Crossfire installation, next to the existing Freelancer.exe, and start it from there. Your regular launcher stays unchanged and is not updated to the beta automatically. Settings, accounts and logs are shared.",
             "To go back to the regular launcher, start Freelancer.exe as usual and delete GameLauncher.exe. Report problems with the beta in the SWAT forum and attach a support package."
           ]
@@ -1456,7 +1456,7 @@
   "history": {
     "entries": [
       {
-        "version": "1.8.0-beta.2",
+        "version": "1.8.0-beta.3",
         "date": "2026-12-26",
         "prerelease": true,
         "relatedIds": [
@@ -1467,6 +1467,7 @@
         "title": "Beta: safer updates, visible connection",
         "notes": [
           "This pre-release is meant for testing. Ask the Crossfire launcher team for the beta code; it is also the password of the ZIP file. Place GameLauncher.exe next to Freelancer.exe in the EXE folder. Your regular launcher stays unchanged and is not updated to the beta automatically.",
+          "Beta 3: when an HTTP/2 connection breaks, the launcher switches to HTTP/1.1 and continues after a short wait, without the former 15-second pause. It now identifies itself to the update server with its real version number.",
           "Beta 2: when a download breaks off after the server has already answered, the log now names the Cloudflare Ray ID of that response, so the server administrator can look it up. The log line at the start of an update states the real number of parallel downloads.",
           "Game updates replace a file only after its replacement has been downloaded completely and checked. If an update does not finish, Multiplayer stays blocked – also after a restart – until an update completes online. Single Player remains available after a warning.",
           "An icon in the title bar shows the update server state: connected, unstable, busy, restricted or offline. Hover over it to see the text.",
