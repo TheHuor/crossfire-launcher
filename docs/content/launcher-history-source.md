@@ -23,3 +23,6 @@ Pre-release. Built by the launcher's release workflow from CrossfireGameLauncher
 
 ## Version 1.8.0-beta.2
 Pre-release. Tag v1.8.0-beta.2 on CrossfireGameLauncher master `43ae908` (adds #199 and #200 to beta 1), built by the release workflow on 2026-12-26 and published here as an AES-encrypted x86 ZIP: https://github.com/TheHuor/crossfire-launcher/releases/tag/v1.8.0-beta.2. The history entry was renamed from 1.8.0-beta and gained one note for the beta 2 changes (Ray ID for downloads that break off after a successful start; log line naming the parallel-download limit as an upper bound). Same beta code as beta 1.
+
+## Version 1.8.0-beta.3
+Pre-release. Tag v1.8.0-beta.3 on CrossfireGameLauncher master `831f821` (adds #201 and #202 to beta 2), built by the release workflow on 2026-12-26 and published here as an AES-encrypted x86 ZIP: https://github.com/TheHuor/crossfire-launcher/releases/tag/v1.8.0-beta.3. The history entry was renamed from 1.8.0-beta.2 and gained one note for the beta 3 changes (no 15-second pause when one HTTP/2 connection breaks; real version in the User-Agent). Same beta code.
