@@ -14,7 +14,7 @@ test('player chronicle is bilingual, ordered and renders every documented entry'
  assert.deepEqual(shape(contents[0]),shape(contents[1]));
  for(const c of contents){
   const entries=c.history.entries;
-  assert.equal(entries[0].version,'1.7.7');assert.equal(entries.at(-1).version,'0.9.1');
+  assert.equal(entries[0].version,'1.8.0-beta');assert.equal(entries.at(-1).version,'0.9.1');
   assert.ok(entries.length>=10);
   const html=renderPage(c,'history','../../');
   for(const [index,v]of entries.entries()){
@@ -25,5 +25,20 @@ test('player chronicle is bilingual, ordered and renders every documented entry'
   }
   assert.match(html,/<time datetime=/);
   assert.match(html,/history\/#[^"]+/);
+ }
+});
+test('pre-release entries are marked and link to the beta download in both languages',async()=>{
+ for(const l of ['de','en']){
+  const c=JSON.parse(await readFile(new URL('../content/'+l+'.json',import.meta.url),'utf8'));
+  const beta=c.history.entries.filter(v=>v.prerelease);
+  assert.ok(beta.length>=1);
+  assert.match(c.links.beta,/^https:\/\/github\.com\/TheHuor\/crossfire-launcher\/releases\/tag\/v\d+\.\d+\.\d+-/);
+  const html=renderPage(c,'history','../../');
+  assert.ok(html.includes('release-badge-beta'));
+  assert.ok(html.includes('href="'+c.links.beta+'"'));
+  assert.equal(html.split('release-download').length-1,beta.length);
+  const updates=c.articles.find(a=>a.id==='updates');
+  assert.ok(updates.sections.some(s=>s.id==='beta-test'));
+  assert.ok(renderPage(c,'guide','../').includes('href="'+c.links.beta+'"'));
  }
 });

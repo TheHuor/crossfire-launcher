@@ -121,7 +121,9 @@
     "historyVersionNav": "Version auswählen",
     "historySource": "Redaktionell zusammengefasst aus der CHANGELOG.md und den Änderungen der Git-Tags des Crossfire Game Launcher. Die Chronik zeigt nicht deine installierte Version. Rein interne Entwickleränderungen sind ausgelassen.",
     "historyScope": "Diese Chronik beschreibt den Launcher. Änderungen an Missionen, Schiffen oder Multiplayer-Spielinhalten gehören zu den Crossfire-Spielupdates.",
-    "historyLink": "Zur Launcher-Chronik"
+    "historyLink": "Zur Launcher-Chronik",
+    "historyBeta": "Beta",
+    "historyBetaDownload": "Beta auf GitHub herunterladen"
   },
   "links": {
     "download": "https://swat-portal.com/forum/filebase/file/1098-crossfire-2-0-client-edition/",
@@ -130,7 +132,8 @@
     "community": "https://swat-portal.com/forum/",
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
-    "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/"
+    "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/tag/v1.8.0-beta"
   },
   "pages": [
     "home",
@@ -192,7 +195,11 @@
         "start",
         "play",
         "download",
-        "aktualisieren"
+        "aktualisieren",
+        "beta",
+        "vorabversion",
+        "unvollständig",
+        "multiplayer gesperrt"
       ],
       "sections": [
         {
@@ -232,6 +239,24 @@
           "paragraphs": [
             "Navigation Error bedeutet, dass der Launcher nicht im erforderlichen Verzeichnis liegt. Er muss im EXE-Ordner deiner Crossfire-Installation liegen, zum Beispiel D:\\Freelancer Crossfire\\EXE.",
             "Bestätige den Hinweis mit Set Course. Lege die Launcher-Datei in diesen EXE-Ordner und starte sie von dort erneut. Verwende das Verzeichnis der tatsächlichen Crossfire-Installation."
+          ]
+        },
+        {
+          "id": "incomplete-update",
+          "heading": "Ein Update wurde nicht abgeschlossen",
+          "paragraphs": [
+            "Ab Launcher 1.8.0 ersetzt ein Spielupdate eine Datei erst, wenn ihr Ersatz vollständig heruntergeladen und geprüft ist. Bricht ein Update ab oder fehlen Dateien, merkt sich der Launcher das.",
+            "Multiplayer bleibt dann gesperrt, auch nach einem Neustart, bis ein Update online vollständig abgeschlossen ist. Ein teilweise aktualisiertes Spiel kann sonst vom Spielserver als verändert erkannt werden.",
+            "Single Player kannst du trotzdem starten: Bestätige dazu Play Single Player Anyway. Cancel Launch bricht den Start ab. Die Bestätigung gilt nur für diesen einen Start."
+          ]
+        },
+        {
+          "id": "beta-test",
+          "heading": "Die Beta-Version testen",
+          "paragraphs": [
+            "Launcher 1.8.0-beta ist eine Vorabversion zum Testen. Lade auf der GitHub-Seite der Beta die ZIP-Datei für dein Windows herunter (win-x64 für 64-Bit, empfohlen) und entpacke sie.",
+            "Lege GameLauncher.exe in den EXE-Ordner deiner Crossfire-Installation, neben die vorhandene Freelancer.exe, und starte sie von dort. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert. Einstellungen, Accounts und Logs werden gemeinsam genutzt.",
+            "Zurück zum regulären Launcher: Starte Freelancer.exe wie gewohnt und lösche GameLauncher.exe. Melde Probleme mit der Beta im SWAT-Forum und hänge ein Support-Paket an."
           ]
         }
       ],
@@ -379,7 +404,11 @@
         "scale",
         "einstellungen",
         "grafik",
-        "musik"
+        "musik",
+        "network",
+        "netzwerk",
+        "connection mode",
+        "verbindungsmodus"
       ],
       "sections": [
         {
@@ -432,6 +461,14 @@
             "Collect crash data when the game crashes (experimental) aktiviert die optionale Crash-Dump-Erfassung. Sie ist im Screenshot ausgeschaltet.",
             "Crash dumps to keep legt die Anzahl aufbewahrter Dumps fest; die Aufnahme zeigt 5. Verbose logging ist hier eingeschaltet und ergänzt detailliertere Log-Einträge. Diese Beispielwerte sind keine vorgeschriebenen Einstellungen."
           ]
+        },
+        {
+          "id": "network-options",
+          "heading": "Network: Verbindung und Diagnose",
+          "paragraphs": [
+            "Connection mode steht auf Automatic (recommended). Der Launcher passt sich dann selbst an Netzwerk und Server an. Compatibility mode lädt weniger Dateien gleichzeitig herunter und hilft bei instabilen Verbindungen. Eine Änderung wirkt nach einem Neustart des Launchers.",
+            "Run Network Diagnostics prüft einmal die Verbindung zum Update-Server. Restore Defaults stellt wieder Automatic ein. Zeitlimits, Wiederholungen und Sicherheitsprüfungen regelt der Launcher selbst; dafür gibt es keine Einstellungen."
+          ]
         }
       ],
       "source": "project"
@@ -447,7 +484,12 @@
         "retry",
         "server",
         "verbindung",
-        "internet"
+        "internet",
+        "diagnose",
+        "diagnostics",
+        "status",
+        "cloudflare",
+        "verbindungssymbol"
       ],
       "sections": [
         {
@@ -464,6 +506,23 @@
           "heading": "Wenn es weiterhin nicht klappt",
           "paragraphs": [
             "Notiere die genaue Meldung und den Zeitpunkt. Öffne Log und sichere die Informationen für den Support. Die Website zeigt keinen Live-Serverstatus an."
+          ]
+        },
+        {
+          "id": "connection-status",
+          "heading": "Das Verbindungssymbol in der Titelleiste",
+          "paragraphs": [
+            "Ab Launcher 1.8.0 zeigt ein kleines Symbol in der Titelleiste den Zustand des Update-Servers. Fahre mit der Maus darüber, um den Text zu sehen.",
+            "Volles Signal: Connected to update server. Schwaches Signal: Unstable connection – adapting downloads; der Launcher lädt weniger Dateien gleichzeitig. Uhr: Update server busy – waiting to retry; der Launcher wartet kurz. Verbotsschild: Update server access temporarily restricted, zum Beispiel durch eine Sicherheitsprüfung. Durchgestrichenes Signal: Offline mode.",
+            "Solange noch kein Update-Download abgeschlossen ist, bleibt das Symbol ausgeblendet. Es sendet selbst keine Anfragen."
+          ]
+        },
+        {
+          "id": "network-diagnostics",
+          "heading": "Die Verbindung zum Update-Server prüfen",
+          "paragraphs": [
+            "Öffne Settings → Network und klicke Run Network Diagnostics. Der Launcher fragt den Update-Server einmal an und zeigt das Ergebnis, zum Beispiel OK, eine Sicherheitsprüfung oder keine Netzwerkverbindung.",
+            "Copy Result kopiert einen kurzen Bericht ohne Adressen, Pfade oder persönliche Daten. Füge ihn in deinen Beitrag im SWAT-Forum ein. Die Prüfung läuft nicht während eines Updates, verändert den Update-Stand nicht und hebt eine Multiplayer-Sperre nicht auf."
           ]
         }
       ],
@@ -967,7 +1026,7 @@
     {
       "id": "connection",
       "title": "Offline-Anzeige einordnen",
-      "body": "Prüfe, ob dein Computer eine Internetverbindung hat. Verwende Retry im Launcher, wenn sie wieder verfügbar ist. Wenn die Meldung bleibt, notiere Zeitpunkt und Text für den Support.",
+      "body": "Prüfe, ob dein Computer eine Internetverbindung hat, und achte auf das Verbindungssymbol in der Titelleiste. Verwende Retry im Launcher, wenn die Verbindung wieder verfügbar ist. Ab Launcher 1.8.0 prüft Settings → Network → Run Network Diagnostics den Update-Server; Copy Result liefert einen Bericht für den Support.",
       "choices": [
         {
           "label": "Informationen für den Support sammeln",
@@ -1096,7 +1155,7 @@
         },
         {
           "title": "Bereich auswählen",
-          "body": "Prüfe die angebotenen Bereiche für Grafik, Oberfläche, Musik und Diagnose."
+          "body": "Prüfe die angebotenen Bereiche für Grafik, Oberfläche, Musik, Netzwerk und Diagnose."
         },
         {
           "title": "Eine Änderung ausprobieren",
@@ -1132,7 +1191,11 @@
       "steps": [
         {
           "title": "Verbindungszustand prüfen",
-          "body": "Achte auf die Offline-Meldung und prüfe, ob dein Computer eine Internetverbindung hat."
+          "body": "Achte auf das Verbindungssymbol in der Titelleiste oder die Offline-Meldung und prüfe, ob dein Computer eine Internetverbindung hat."
+        },
+        {
+          "title": "Diagnose ausführen",
+          "body": "Öffne Settings → Network, klicke Run Network Diagnostics und kopiere das Ergebnis mit Copy Result."
         },
         {
           "title": "Retry verwenden",
@@ -1387,6 +1450,25 @@
   ],
   "history": {
     "entries": [
+      {
+        "version": "1.8.0-beta",
+        "date": "2026-12-26",
+        "prerelease": true,
+        "relatedIds": [
+          "updates",
+          "settings",
+          "offline"
+        ],
+        "title": "Beta: Updates sicherer, Verbindung sichtbar",
+        "notes": [
+          "Diese Vorabversion ist zum Testen gedacht. Lade sie auf GitHub herunter und lege GameLauncher.exe neben Freelancer.exe in den EXE-Ordner. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert.",
+          "Spielupdates ersetzen eine Datei erst, wenn ihr Ersatz vollständig heruntergeladen und geprüft ist. Wird ein Update nicht fertig, bleibt Multiplayer gesperrt – auch nach einem Neustart –, bis ein Update online abgeschlossen ist. Single Player bleibt nach einer Warnung möglich.",
+          "Ein Symbol in der Titelleiste zeigt den Zustand des Update-Servers: verbunden, instabil, ausgelastet, eingeschränkt oder offline. Fährst du mit der Maus darüber, erscheint der Text.",
+          "Neu in den Einstellungen ist der Tab Network: Verbindungsmodus Automatic oder Compatibility mode und Run Network Diagnostics, eine einmalige Prüfung des Update-Servers mit kopierbarem Ergebnis für den Support.",
+          "Downloads passen sich an: Der Launcher startet mit drei Dateien gleichzeitig, steigert sich auf sechs und bremst bei Fehlern oder Serverlast automatisch. Sicherheitsprüfungen von Cloudflare werden erkannt und nicht umgangen.",
+          "Launcher-Updates installiert der Launcher jetzt selbst – mit Prüfung, Sicherung und Rücknahme bei Fehlern. Tooltips passen zum dunklen Launcher-Design und wachsen mit der UI-Skalierung."
+        ]
+      },
       {
         "version": "1.7.7",
         "date": "2026-10-25",

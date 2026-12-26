@@ -121,7 +121,9 @@
     "historyVersionNav": "Choose a version",
     "historySource": "Editorial summary of the Crossfire Game Launcher CHANGELOG.md and changes in Git tags. This history does not indicate your installed version. Changes purely for developers are omitted.",
     "historyScope": "This history covers the launcher. Changes to missions, ships or Multiplayer game content belong to Crossfire game updates.",
-    "historyLink": "Explore launcher history"
+    "historyLink": "Explore launcher history",
+    "historyBeta": "Beta",
+    "historyBetaDownload": "Download the beta on GitHub"
   },
   "links": {
     "download": "https://swat-portal.com/forum/filebase/file/1098-crossfire-2-0-client-edition/",
@@ -130,7 +132,8 @@
     "community": "https://swat-portal.com/forum/",
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
-    "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/"
+    "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/tag/v1.8.0-beta"
   },
   "pages": [
     "home",
@@ -192,7 +195,11 @@
         "start",
         "play",
         "download",
-        "aktualisieren"
+        "aktualisieren",
+        "beta",
+        "pre-release",
+        "incomplete",
+        "multiplayer blocked"
       ],
       "sections": [
         {
@@ -232,6 +239,24 @@
           "paragraphs": [
             "Navigation Error means the launcher is outside its required directory. It must be in the EXE folder of your Crossfire installation, for example D:\\Freelancer Crossfire\\EXE.",
             "Confirm the message with Set Course. Place the launcher file in that EXE folder and launch it again from there. Use the directory of your actual Crossfire installation."
+          ]
+        },
+        {
+          "id": "incomplete-update",
+          "heading": "An update did not finish",
+          "paragraphs": [
+            "From launcher 1.8.0, a game update replaces a file only after its replacement has been downloaded completely and checked. If an update stops or files are missing, the launcher remembers it.",
+            "Multiplayer then stays blocked, also after a restart, until an update completes online. Otherwise the game server could flag a partly updated game as modified.",
+            "You can still start Single Player: confirm Play Single Player Anyway. Cancel Launch stops the start. The confirmation applies to that one start only."
+          ]
+        },
+        {
+          "id": "beta-test",
+          "heading": "Test the beta version",
+          "paragraphs": [
+            "Launcher 1.8.0-beta is a pre-release for testing. On the beta's GitHub page, download the ZIP file for your Windows (win-x64 for 64-bit, recommended) and extract it.",
+            "Place GameLauncher.exe in the EXE folder of your Crossfire installation, next to the existing Freelancer.exe, and start it from there. Your regular launcher stays unchanged and is not updated to the beta automatically. Settings, accounts and logs are shared.",
+            "To go back to the regular launcher, start Freelancer.exe as usual and delete GameLauncher.exe. Report problems with the beta in the SWAT forum and attach a support package."
           ]
         }
       ],
@@ -379,7 +404,9 @@
         "scale",
         "einstellungen",
         "grafik",
-        "musik"
+        "musik",
+        "network",
+        "connection mode"
       ],
       "sections": [
         {
@@ -432,6 +459,14 @@
             "Collect crash data when the game crashes (experimental) enables optional crash-dump capture. It is disabled in the screenshot.",
             "Crash dumps to keep controls how many dumps are retained; this capture shows 5. Verbose logging is enabled here and adds more detailed log entries. These example values are not required settings."
           ]
+        },
+        {
+          "id": "network-options",
+          "heading": "Network: connection and diagnostics",
+          "paragraphs": [
+            "Connection mode is set to Automatic (recommended), so the launcher adapts to the network and server by itself. Compatibility mode downloads fewer files at once and helps on unstable connections. A change takes effect after restarting the launcher.",
+            "Run Network Diagnostics checks the connection to the update server once. Restore Defaults switches back to Automatic. Timeouts, retries and security checks are handled by the launcher; there are no settings for them."
+          ]
         }
       ],
       "source": "project"
@@ -447,7 +482,11 @@
         "retry",
         "server",
         "verbindung",
-        "internet"
+        "internet",
+        "diagnostics",
+        "status",
+        "cloudflare",
+        "connection icon"
       ],
       "sections": [
         {
@@ -464,6 +503,23 @@
           "heading": "If it still does not work",
           "paragraphs": [
             "Record the exact message and time. Open Log and save the information for support. This website does not display live server status."
+          ]
+        },
+        {
+          "id": "connection-status",
+          "heading": "The connection icon in the title bar",
+          "paragraphs": [
+            "From launcher 1.8.0, a small icon in the title bar shows the update server state. Hover over it to see the text.",
+            "Full signal: Connected to update server. Weak signal: Unstable connection – adapting downloads; the launcher downloads fewer files at once. Clock: Update server busy – waiting to retry; the launcher waits briefly. No-entry sign: Update server access temporarily restricted, for example by a security check. Struck-through signal: Offline mode.",
+            "The icon stays hidden until the first update download has finished. It does not send any requests itself."
+          ]
+        },
+        {
+          "id": "network-diagnostics",
+          "heading": "Check the connection to the update server",
+          "paragraphs": [
+            "Open Settings → Network and click Run Network Diagnostics. The launcher contacts the update server once and shows the result, for example OK, a security check or no network connection.",
+            "Copy Result copies a short report without addresses, paths or personal data. Paste it into your post in the SWAT forum. The check does not run during an update, does not change the update state and does not lift a Multiplayer block."
           ]
         }
       ],
@@ -967,7 +1023,7 @@
     {
       "id": "connection",
       "title": "Understand the offline display",
-      "body": "Check whether your computer has an internet connection. Use Retry in the launcher when it becomes available. If the message remains, record the time and text for support.",
+      "body": "Check whether your computer has an internet connection and watch the connection icon in the title bar. Use Retry in the launcher when the connection is available again. From launcher 1.8.0, Settings → Network → Run Network Diagnostics checks the update server; Copy Result provides a report for support.",
       "choices": [
         {
           "label": "Collect information for support",
@@ -1096,7 +1152,7 @@
         },
         {
           "title": "Choose a category",
-          "body": "Review the available graphics, interface, music and diagnostics categories."
+          "body": "Review the available graphics, interface, music, network and diagnostics categories."
         },
         {
           "title": "Try one change",
@@ -1132,7 +1188,11 @@
       "steps": [
         {
           "title": "Check the connection state",
-          "body": "Look for the offline message and check whether your computer has internet access."
+          "body": "Look for the connection icon in the title bar or the offline message and check whether your computer has internet access."
+        },
+        {
+          "title": "Run diagnostics",
+          "body": "Open Settings → Network, click Run Network Diagnostics and copy the result with Copy Result."
         },
         {
           "title": "Use Retry",
@@ -1387,6 +1447,25 @@
   ],
   "history": {
     "entries": [
+      {
+        "version": "1.8.0-beta",
+        "date": "2026-12-26",
+        "prerelease": true,
+        "relatedIds": [
+          "updates",
+          "settings",
+          "offline"
+        ],
+        "title": "Beta: safer updates, visible connection",
+        "notes": [
+          "This pre-release is meant for testing. Download it on GitHub and place GameLauncher.exe next to Freelancer.exe in the EXE folder. Your regular launcher stays unchanged and is not updated to the beta automatically.",
+          "Game updates replace a file only after its replacement has been downloaded completely and checked. If an update does not finish, Multiplayer stays blocked – also after a restart – until an update completes online. Single Player remains available after a warning.",
+          "An icon in the title bar shows the update server state: connected, unstable, busy, restricted or offline. Hover over it to see the text.",
+          "Settings has a new Network tab: connection mode Automatic or Compatibility mode, and Run Network Diagnostics, a one-time check of the update server with a copyable result for support.",
+          "Downloads adapt: the launcher starts with three files at a time, rises to six and slows down automatically on errors or server load. Cloudflare security checks are recognized and not bypassed.",
+          "The launcher now installs its own updates – with verification, backups and rollback on errors. Tooltips match the dark launcher design and grow with the UI scale."
+        ]
+      },
       {
         "version": "1.7.7",
         "date": "2026-10-25",
