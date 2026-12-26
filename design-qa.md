@@ -36,3 +36,7 @@ Windows first-launch help added in DE/EN without the supplied German screenshot,
 ## Current maintenance snapshot — 2026-10-11
 
 The current build has 28 localized pages plus the language entry and legacy guide. The suite has 18 passing tests. History includes 13 curated entries through 1.7.5, with release-tag provenance for 1.7.4 and 1.7.5. Expanded DE/EN account help covers imports, organization and actual error messages verified against source. Desktop import guidance was visually checked. Historical counts above refer to their earlier verification stages, not the current site. GitHub master was updated; live Pages publication remains unconfirmed.
+
+## Launcher 1.8.0-beta — 2026-12-26
+
+History shows 1.8.0-beta first with a Beta badge and a download button to the GitHub pre-release; the Updates article and feature page gain "An update did not finish" and "Test the beta version" (with the same download button); Settings gains "Network: connection and diagnostics"; Connection & offline gains the title-bar icon and network diagnostics sections. Feature workflows and the connection troubleshooting node mention the icon and diagnostics. `npm run build` and `npm test` (19 tests, including a new pre-release rendering test) passed. Browser checks are listed in the pull request.
