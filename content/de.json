@@ -123,7 +123,14 @@
     "historyScope": "Diese Chronik beschreibt den Launcher. Änderungen an Missionen, Schiffen oder Multiplayer-Spielinhalten gehören zu den Crossfire-Spielupdates.",
     "historyLink": "Zur Launcher-Chronik",
     "historyBeta": "Beta",
-    "historyBetaDownload": "Beta auf GitHub herunterladen"
+    "historyBetaDownload": "Beta herunterladen (x86-ZIP)",
+    "betaCodeLabel": "Beta-Code",
+    "betaCodeButton": "Code prüfen",
+    "betaCodeHint": "Der Download ist mit einem Beta-Code geschützt. Den Code bekommst du auf Anfrage vom Crossfire-Launcher-Team. Er ist zugleich das Passwort der ZIP-Datei: Entpacke sie mit 7-Zip und gib den Code genau so ein, wie du ihn erhalten hast. Der Windows-Explorer kann diese ZIP nicht öffnen.",
+    "betaCodeOk": "Code bestätigt. Der Download ist freigeschaltet.",
+    "betaCodeWrong": "Der Code stimmt nicht. Prüfe die Schreibweise.",
+    "betaCodeUnavailable": "Dein Browser kann den Code nicht prüfen. Öffne die Seite in einem aktuellen Browser.",
+    "betaCodeNoScript": "Zum Prüfen des Codes wird JavaScript benötigt."
   },
   "links": {
     "download": "https://swat-portal.com/forum/filebase/file/1098-crossfire-2-0-client-edition/",
@@ -133,7 +140,8 @@
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
     "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
-    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/tag/v1.8.0-beta"
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta/CrossfireGameLauncher-1.8.0-beta-win-x86.zip",
+    "betaCodeSha256": "46bb5429812567f65d6be0a3adac93cb55781759f04afe0a6e047d824056abb7"
   },
   "pages": [
     "home",
@@ -254,7 +262,7 @@
           "id": "beta-test",
           "heading": "Die Beta-Version testen",
           "paragraphs": [
-            "Launcher 1.8.0-beta ist eine Vorabversion zum Testen. Lade auf der GitHub-Seite der Beta die ZIP-Datei für dein Windows herunter (win-x64 für 64-Bit, empfohlen) und entpacke sie.",
+            "Launcher 1.8.0-beta ist eine Vorabversion zum Testen. Gib unten deinen Beta-Code ein, lade CrossfireGameLauncher-1.8.0-beta-win-x86.zip herunter und entpacke sie mit 7-Zip; der Code ist das Passwort. Die Datei läuft auf 32- und 64-Bit-Windows.",
             "Lege GameLauncher.exe in den EXE-Ordner deiner Crossfire-Installation, neben die vorhandene Freelancer.exe, und starte sie von dort. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert. Einstellungen, Accounts und Logs werden gemeinsam genutzt.",
             "Zurück zum regulären Launcher: Starte Freelancer.exe wie gewohnt und lösche GameLauncher.exe. Melde Probleme mit der Beta im SWAT-Forum und hänge ein Support-Paket an."
           ]
@@ -1461,7 +1469,7 @@
         ],
         "title": "Beta: Updates sicherer, Verbindung sichtbar",
         "notes": [
-          "Diese Vorabversion ist zum Testen gedacht. Lade sie auf GitHub herunter und lege GameLauncher.exe neben Freelancer.exe in den EXE-Ordner. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert.",
+          "Diese Vorabversion ist zum Testen gedacht. Den Beta-Code für den Download bekommst du auf Anfrage vom Crossfire-Launcher-Team; er ist auch das Passwort der ZIP-Datei. Lege GameLauncher.exe neben Freelancer.exe in den EXE-Ordner. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert.",
           "Spielupdates ersetzen eine Datei erst, wenn ihr Ersatz vollständig heruntergeladen und geprüft ist. Wird ein Update nicht fertig, bleibt Multiplayer gesperrt – auch nach einem Neustart –, bis ein Update online abgeschlossen ist. Single Player bleibt nach einer Warnung möglich.",
           "Ein Symbol in der Titelleiste zeigt den Zustand des Update-Servers: verbunden, instabil, ausgelastet, eingeschränkt oder offline. Fährst du mit der Maus darüber, erscheint der Text.",
           "Neu in den Einstellungen ist der Tab Network: Verbindungsmodus Automatic oder Compatibility mode und Run Network Diagnostics, eine einmalige Prüfung des Update-Servers mit kopierbarem Ergebnis für den Support.",

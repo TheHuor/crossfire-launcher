@@ -123,7 +123,14 @@
     "historyScope": "This history covers the launcher. Changes to missions, ships or Multiplayer game content belong to Crossfire game updates.",
     "historyLink": "Explore launcher history",
     "historyBeta": "Beta",
-    "historyBetaDownload": "Download the beta on GitHub"
+    "historyBetaDownload": "Download the beta (x86 ZIP)",
+    "betaCodeLabel": "Beta code",
+    "betaCodeButton": "Check code",
+    "betaCodeHint": "The download is protected by a beta code. Ask the Crossfire launcher team for the code. It is also the password of the ZIP file: extract it with 7-Zip and enter the code exactly as you received it. Windows Explorer cannot open this ZIP.",
+    "betaCodeOk": "Code confirmed. The download is unlocked.",
+    "betaCodeWrong": "The code is not correct. Check the spelling.",
+    "betaCodeUnavailable": "Your browser cannot check the code. Open the page in a current browser.",
+    "betaCodeNoScript": "JavaScript is required to check the code."
   },
   "links": {
     "download": "https://swat-portal.com/forum/filebase/file/1098-crossfire-2-0-client-edition/",
@@ -133,7 +140,8 @@
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
     "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
-    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/tag/v1.8.0-beta"
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta/CrossfireGameLauncher-1.8.0-beta-win-x86.zip",
+    "betaCodeSha256": "46bb5429812567f65d6be0a3adac93cb55781759f04afe0a6e047d824056abb7"
   },
   "pages": [
     "home",
@@ -254,7 +262,7 @@
           "id": "beta-test",
           "heading": "Test the beta version",
           "paragraphs": [
-            "Launcher 1.8.0-beta is a pre-release for testing. On the beta's GitHub page, download the ZIP file for your Windows (win-x64 for 64-bit, recommended) and extract it.",
+            "Launcher 1.8.0-beta is a pre-release for testing. Enter your beta code below, download CrossfireGameLauncher-1.8.0-beta-win-x86.zip and extract it with 7-Zip; the code is the password. The file runs on 32-bit and 64-bit Windows.",
             "Place GameLauncher.exe in the EXE folder of your Crossfire installation, next to the existing Freelancer.exe, and start it from there. Your regular launcher stays unchanged and is not updated to the beta automatically. Settings, accounts and logs are shared.",
             "To go back to the regular launcher, start Freelancer.exe as usual and delete GameLauncher.exe. Report problems with the beta in the SWAT forum and attach a support package."
           ]
@@ -1458,7 +1466,7 @@
         ],
         "title": "Beta: safer updates, visible connection",
         "notes": [
-          "This pre-release is meant for testing. Download it on GitHub and place GameLauncher.exe next to Freelancer.exe in the EXE folder. Your regular launcher stays unchanged and is not updated to the beta automatically.",
+          "This pre-release is meant for testing. Ask the Crossfire launcher team for the beta code; it is also the password of the ZIP file. Place GameLauncher.exe next to Freelancer.exe in the EXE folder. Your regular launcher stays unchanged and is not updated to the beta automatically.",
           "Game updates replace a file only after its replacement has been downloaded completely and checked. If an update does not finish, Multiplayer stays blocked – also after a restart – until an update completes online. Single Player remains available after a warning.",
           "An icon in the title bar shows the update server state: connected, unstable, busy, restricted or offline. Hover over it to see the text.",
           "Settings has a new Network tab: connection mode Automatic or Compatibility mode, and Run Network Diagnostics, a one-time check of the update server with a copyable result for support.",

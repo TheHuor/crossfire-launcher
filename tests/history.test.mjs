@@ -32,13 +32,14 @@ test('pre-release entries are marked and link to the beta download in both langu
   const c=JSON.parse(await readFile(new URL('../content/'+l+'.json',import.meta.url),'utf8'));
   const beta=c.history.entries.filter(v=>v.prerelease);
   assert.ok(beta.length>=1);
-  assert.match(c.links.beta,/^https:\/\/github\.com\/TheHuor\/crossfire-launcher\/releases\/tag\/v\d+\.\d+\.\d+-/);
+  assert.match(c.links.beta,/^https:\/\/github\.com\/TheHuor\/crossfire-launcher\/releases\/download\/v\d+\.\d+\.\d+-[^/]+\/[^/]+-win-x86\.zip$/);
   const html=renderPage(c,'history','../../');
   assert.ok(html.includes('release-badge-beta'));
-  assert.ok(html.includes('href="'+c.links.beta+'"'));
+  assert.ok(html.includes('data-href="'+c.links.beta+'"'));
+  assert.ok(!html.includes(' href="'+c.links.beta+'"'));
   assert.equal(html.split('release-download').length-1,beta.length);
   const updates=c.articles.find(a=>a.id==='updates');
   assert.ok(updates.sections.some(s=>s.id==='beta-test'));
-  assert.ok(renderPage(c,'guide','../').includes('href="'+c.links.beta+'"'));
+  assert.ok(renderPage(c,'guide','../').includes('data-href="'+c.links.beta+'"'));
  }
 });
