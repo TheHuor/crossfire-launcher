@@ -254,7 +254,7 @@
           "id": "beta-test",
           "heading": "Die Beta-Version testen",
           "paragraphs": [
-            "Launcher 1.8.0-beta ist eine Vorabversion zum Testen. Lade auf der GitHub-Seite der Beta die ZIP-Datei für dein Windows herunter (win-x64 für 64-Bit, empfohlen) und entpacke sie.",
+            "Launcher 1.8.0-beta ist eine Vorabversion zum Testen. Lade auf der GitHub-Seite der Beta die Datei CrossfireGameLauncher-1.8.0-beta-win-x86.zip herunter und entpacke sie. Sie läuft auf 32- und 64-Bit-Windows.",
             "Lege GameLauncher.exe in den EXE-Ordner deiner Crossfire-Installation, neben die vorhandene Freelancer.exe, und starte sie von dort. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert. Einstellungen, Accounts und Logs werden gemeinsam genutzt.",
             "Zurück zum regulären Launcher: Starte Freelancer.exe wie gewohnt und lösche GameLauncher.exe. Melde Probleme mit der Beta im SWAT-Forum und hänge ein Support-Paket an."
           ]
