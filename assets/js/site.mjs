@@ -2,6 +2,7 @@ import {initOnboarding} from './onboarding.mjs';
 import {safeWrite,browserStorage} from './storage.mjs';
 import {initSearch} from './search.mjs';
 import {initSupport} from './support.mjs';
+import {initBetaGates} from './beta.mjs';
 const dataNode=document.getElementById('site-data');
 export function initSite(root=document){
  const c=JSON.parse(dataNode.textContent),u=c.ui;
@@ -31,3 +32,4 @@ const content=initSite();
 initOnboarding();
 initSearch(document,content.articles,content.locale);
 initSupport(document,content.supportNodes,content.locale);
+initBetaGates(document,content.ui);
