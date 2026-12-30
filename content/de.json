@@ -140,7 +140,7 @@
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
     "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
-    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.4/CrossfireGameLauncher-1.8.0-beta.4-win-x86.zip",
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.5/CrossfireGameLauncher-1.8.0-beta.5-win-x86.zip",
     "betaCodeSha256": "46bb5429812567f65d6be0a3adac93cb55781759f04afe0a6e047d824056abb7"
   },
   "pages": [
@@ -262,7 +262,7 @@
           "id": "beta-test",
           "heading": "Die Beta-Version testen",
           "paragraphs": [
-            "Launcher 1.8.0-beta.4 ist eine Vorabversion zum Testen. Gib unten deinen Beta-Code ein, lade CrossfireGameLauncher-1.8.0-beta.4-win-x86.zip herunter und entpacke sie mit 7-Zip; der Code ist das Passwort. Die Datei läuft auf 32- und 64-Bit-Windows.",
+            "Launcher 1.8.0-beta.5 ist eine Vorabversion zum Testen. Gib unten deinen Beta-Code ein, lade CrossfireGameLauncher-1.8.0-beta.5-win-x86.zip herunter und entpacke sie mit 7-Zip; der Code ist das Passwort. Die Datei läuft auf 32- und 64-Bit-Windows.",
             "Lege GameLauncher.exe in den EXE-Ordner deiner Crossfire-Installation, neben die vorhandene Freelancer.exe, und starte sie von dort. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert. Einstellungen, Accounts und Logs werden gemeinsam genutzt.",
             "Zurück zum regulären Launcher: Starte Freelancer.exe wie gewohnt und lösche GameLauncher.exe. Melde Probleme mit der Beta im SWAT-Forum und hänge ein Support-Paket an.",
             "Du spielst unter Linux? Die Seite „Launcher unter Linux“ beschreibt den Start mit Wine oder Lutris."
@@ -790,7 +790,7 @@
           "id": "linux-news",
           "heading": "Die News-Ansicht bleibt leer",
           "paragraphs": [
-            "Unter Linux zeigt der Launcher die News über Wine Gecko, die Browser-Komponente von Wine. WebView2 brauchst du dafür nicht; es kann unter Wine leer bleiben oder einfrieren.",
+            "Unter Linux zeigt der Launcher die News über Wine Gecko, die Browser-Komponente von Wine. WebView2 brauchst du dafür nicht; es kann unter Wine flackern, leer bleiben oder einfrieren. Ab 1.8.0-beta.5 nutzt der Launcher es dort nur noch, wenn Gecko fehlt.",
             "Erscheint Navigation Offline mit der Schaltfläche Install News View, fehlt Gecko. Die Schaltfläche lässt Wine die Komponente herunterladen und installieren (etwa 55 MB). Danach erscheinen die News ohne Neustart.",
             "Klappt das nicht, prüfe, ob mshtml in der Wine-Konfiguration oder in WINEDLLOVERRIDES deaktiviert ist. Open News in Browser öffnet die News in deinem normalen Browser. Updates, Accounts und der Spielstart funktionieren auch ohne News-Ansicht.",
             "Mit Wine 9 oder älter lassen sich die News nicht im Launcher anzeigen. Der Launcher weist darauf hin und bietet den Browser an."
@@ -1676,7 +1676,7 @@
   "history": {
     "entries": [
       {
-        "version": "1.8.0-beta.4",
+        "version": "1.8.0-beta.5",
         "date": "2026-12-30",
         "prerelease": true,
         "relatedIds": [
@@ -1688,6 +1688,7 @@
         "title": "Beta: Linux, sichere Updates, sichtbare Verbindung",
         "notes": [
           "Diese Vorabversion ist zum Testen gedacht. Den Beta-Code für den Download bekommst du auf Anfrage vom Crossfire-Launcher-Team; er ist auch das Passwort der ZIP-Datei. Lege GameLauncher.exe neben Freelancer.exe in den EXE-Ordner. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert.",
+          "Beta 5, Linux: Ist WebView2 im Wine-Prefix installiert, zeigt der Launcher die News trotzdem über Wine Gecko. Das soll das Flackern der News-Seite unter Proton beheben. Der Schatten bleibt nicht mehr als schwarzer Rahmen um ein Fenster stehen.",
           "Beta 4, Linux: Unter Wine 10 oder neuer zeigt der Launcher die News ohne WebView2. Der Schatten bleibt nicht mehr über anderen Programmen liegen, Fenster öffnen sich mittig, und die Crossfire-Schrift wird bei Bedarf installiert. Mehr dazu unter „Launcher unter Linux“.",
           "Beta 4, Updates: Spielupdates funktionieren auch, wenn der Spielordner oder ein Ordner darin ein Link oder eingehängtes Laufwerk ist. Der Fortschritt nennt zusätzlich die geladenen MB und wirkt bei großen Dateien nicht mehr eingefroren.",
           "Beta 3: Bricht eine HTTP/2-Verbindung weg, wechselt der Launcher auf HTTP/1.1 und lädt nach kurzer Wartezeit weiter, ohne die bisherige Pause von 15 Sekunden. Beim Update-Server meldet er sich jetzt mit seiner echten Versionsnummer.",
