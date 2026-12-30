@@ -26,7 +26,7 @@ Open http://127.0.0.1:4173/crossfire-launcher/de/ or http://127.0.0.1:4173/cross
 | `scripts/feature-templates.mjs`, `scripts/history-templates.mjs` | Feature guides and history layout |
 | `scripts/preview.mjs` | Local preview server |
 | `assets/css/`, `assets/js/` | Responsive styling and progressive enhancements |
-| `assets/images/screenshots/` | Approved launcher screenshots, including privacy edits |
+| `assets/images/screenshots/` | Approved launcher screenshots |
 | `assets/fonts/`, `assets/icons/` | Local fonts and licensed icons |
 | `de/`, `en/`, `index.html` | Generated output; do not edit directly |
 | `guide/index.html` | Generated compatible English guide with legacy anchors |
@@ -60,7 +60,7 @@ Edit the source JSON/templates, run build and tests, and commit generated HTML w
 
 Only language (`cf-site-language`) and checklist progress (`cf-site-onboarding-v1`) are saved in browser local storage. Search runs locally. Report text is not persisted or sent; there is no tracking, account login or automatic upload. Static guides remain readable without JavaScript.
 
-Account IDs, signatures and the personal backup path are concealed in the distributed screenshots. Privacy edits are labeled as AI-edited. Never commit the original sensitive account screenshots or real identifiers.
+The account and backup screenshots show made-up sample data. Never commit the original sensitive account screenshots or real identifiers.
 
 Sources include the [official client download](https://swat-portal.com/forum/filebase/file/1098-crossfire-2-0-client-edition/), [installation FAQ](https://swat-portal.com/forum/wcf/faq/), [technical support forum](https://swat-portal.com/forum/board/4-technical-problems/), original guide, owner-supplied screenshots and verified launcher source. Original Freelancer is required; this website does not distribute it. The owner-confirmed installation flow uses the existing launcher to download the new launcher after installation; FLMM is not required for this flow.
 

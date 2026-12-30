@@ -306,7 +306,7 @@
             "Öffne den Account Manager über das AID-Symbol in der oberen Werkzeugleiste. Im Reiter Accounts stehen gespeicherte Profile links und die Details des ausgewählten Profils rechts.",
             "Add fügt ein Profil hinzu. Wähle ein Profil, bearbeite Display name und Notes und bestätige mit Save changes. Notizen können dir helfen, die zugehörigen Charaktere zu erkennen.",
             "Activate selected wählt das markierte Profil aus. Import bietet Importoptionen; die Pfeile dienen zur Reihenfolge der Profile. Delete entfernt ein Profil – sichere wichtige Account-Daten vorher.",
-            "Die aktuelle Installations-ID wird oben angezeigt. Rechts findest du Account name und Account Signature sowie Verify Signature und Regenerate Signature. Die echten Kennungen sind in dieser Aufnahme verdeckt. Teile sie nicht in öffentlichen Screenshots."
+            "Die aktuelle Installations-ID wird oben angezeigt. Rechts findest du Account name und Account Signature sowie Verify Signature und Regenerate Signature. Die Kennungen in dieser Aufnahme sind erfunden. Teile sie nicht in öffentlichen Screenshots."
           ]
         },
         {
@@ -449,7 +449,7 @@
           "id": "graphics-options",
           "heading": "Graphics: Shader und Renderer wählen",
           "paragraphs": [
-            "Wähle unter Shader Options die gewünschte Grafikvariante. Im Screenshot ist DX10/11/12 (V2) ausgewählt.",
+            "Wähle unter Shader Options die gewünschte Grafikvariante. Im Screenshot ist Vanilla FL ausgewählt.",
             "Weitere sichtbare Optionen sind Vanilla FL, Vanilla FL (legacy), DX10/11/12 (V1), OpenGL Renderer, ENB Default (DX9), RS+SFX SMAA (DX9), RS+SFX FXAA (DX9) und RS+SFX Emboss (DX9).",
             "Probiere aus, welche Variante auf deinem PC gut läuft und dir gefällt. Ändere bei Grafikproblemen nur eine Variante und starte das Spiel erneut, damit du die Wirkung vergleichen kannst."
           ]
@@ -1200,6 +1200,12 @@
         ],
         "navigation-error": [
           "navigation-error"
+        ],
+        "game-update": [
+          "update-progress"
+        ],
+        "incomplete-update": [
+          "incomplete-update"
         ]
       }
     },
@@ -1233,10 +1239,10 @@
       ],
       "sectionShots": {
         "account-manager": [
-          "accounts-redacted"
+          "accounts"
         ],
         "account-backup": [
-          "backup-redacted"
+          "backup"
         ]
       }
     },
@@ -1276,7 +1282,11 @@
         ],
         "appearance-options": [
           "settings-appearance",
+          "crossfire-red",
           "petrol"
+        ],
+        "network-options": [
+          "settings-network"
         ]
       }
     },
@@ -1310,6 +1320,12 @@
       "sectionShots": {
         "reconnect": [
           "offline"
+        ],
+        "connection-status": [
+          "connection-status"
+        ],
+        "network-diagnostics": [
+          "network-diagnostics"
         ]
       }
     },
@@ -1437,7 +1453,9 @@
         "offline",
         "support-package"
       ],
-      "shots": [],
+      "shots": [
+        "linux-news"
+      ],
       "workflowTitle": "Unter Linux loslegen",
       "steps": [
         {
@@ -1456,99 +1474,122 @@
           "title": "Rückmeldung geben",
           "body": "Hilf mit: Berichte im SWAT-Forum, was funktioniert und was nicht, und hänge ein Support-Paket an."
         }
-      ]
+      ],
+      "sectionShots": {
+        "linux-news": [
+          "linux-install-news"
+        ]
+      }
     }
   ],
   "launcherShots": [
     {
       "id": "home",
       "file": "launcher-home.jpg",
-      "width": 776,
-      "height": 612,
-      "version": "1.7.3.0",
-      "alt": "Crossfire Launcher mit Werkzeugleiste oben, Informationsbereich und Spielstart-Schaltflächen unten.",
-      "caption": "Hauptansicht: Single Player und Multiplayer unten, Einstellungen, Log und Account-Verwaltung oben."
+      "width": 1140,
+      "height": 894,
+      "version": "1.8.0-beta.4",
+      "alt": "Crossfire Launcher mit Werkzeugleiste und Verbindungssymbol oben, News in der Mitte und den Schaltflächen Single Player und Multiplayer unten.",
+      "caption": "Hauptansicht: Single Player und Multiplayer unten, Einstellungen, Log und Account-Verwaltung oben, daneben das Symbol für die Verbindung."
     },
     {
       "id": "settings-general",
       "file": "settings-general.png",
       "width": 960,
-      "height": 1072,
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme",
+      "height": 1082,
       "caption": "General: Skalierung, Musik, Spieloptionen, Animationen und Diagnose.",
-      "alt": "General: Skalierung, Musik, Spieloptionen, Animationen und Diagnose."
+      "alt": "General: Skalierung, Musik, Spieloptionen, Animationen und Diagnose.",
+      "version": "1.8.0-beta.4"
     },
     {
       "id": "settings-graphics",
       "file": "settings-graphics.png",
       "width": 960,
       "height": 600,
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme",
       "caption": "Graphics: die verfügbaren Shader- und Renderer-Optionen.",
-      "alt": "Graphics: die verfügbaren Shader- und Renderer-Optionen."
+      "alt": "Graphics: die verfügbaren Shader- und Renderer-Optionen.",
+      "version": "1.8.0-beta.4"
     },
     {
       "id": "settings-appearance",
       "file": "settings-appearance.png",
       "width": 960,
       "height": 1221,
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme",
       "caption": "Appearance: Themes, Partikelfarben und Mauszeiger-Sets.",
-      "alt": "Appearance: Themes, Partikelfarben und Mauszeiger-Sets."
+      "alt": "Appearance: Themes, Partikelfarben und Mauszeiger-Sets.",
+      "version": "1.8.0-beta.4"
+    },
+    {
+      "id": "settings-network",
+      "file": "settings-network.png",
+      "width": 960,
+      "height": 679,
+      "version": "1.8.0-beta.4",
+      "alt": "Network: Verbindungsmodus und Netzwerkdiagnose.",
+      "caption": "Network: Verbindungsmodus und Netzwerkdiagnose."
     },
     {
       "id": "logs",
       "file": "logs.png",
       "width": 1350,
       "height": 900,
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme",
-      "caption": "Logs: Einträge mit Zeit und Schweregrad; Kopieren, Speichern, Filter und Support-Paket.",
-      "alt": "Logs: Einträge mit Zeit und Schweregrad; Kopieren, Speichern, Filter und Support-Paket."
+      "caption": "Logs: Einträge mit Zeit und Schweregrad, hier nach „update“ gefiltert; Kopieren, Speichern und Support-Paket.",
+      "alt": "Logs: Einträge mit Zeit und Schweregrad, hier nach „update“ gefiltert; Kopieren, Speichern und Support-Paket.",
+      "version": "1.8.0-beta.4"
     },
     {
-      "id": "accounts-redacted",
-      "file": "accounts-redacted.png",
-      "width": 1617,
-      "height": 973,
-      "alt": "Account Manager: Installations-ID, Account-ID und Signatur verdeckt.",
-      "caption": "Account Manager: Installations-ID, Account-ID und Signatur verdeckt.",
-      "credit": "Vom Projektinhaber bereitgestellt; für Datenschutz mit KI bearbeitet"
+      "id": "accounts",
+      "file": "accounts.png",
+      "width": 1620,
+      "height": 975,
+      "alt": "Account Manager mit drei Beispielprofilen. Alle Kennungen sind erfunden.",
+      "caption": "Account Manager mit drei Beispielprofilen. Alle Kennungen sind erfunden.",
+      "version": "1.8.0-beta.4"
     },
     {
-      "id": "backup-redacted",
-      "file": "backup-redacted.png",
-      "width": 1616,
-      "height": 973,
-      "alt": "MPID-Backup: automatisches Sichern und Wiederherstellen; persönlicher Pfad verdeckt.",
-      "caption": "MPID-Backup: automatisches Sichern und Wiederherstellen; persönlicher Pfad verdeckt.",
-      "credit": "Vom Projektinhaber bereitgestellt; für Datenschutz mit KI bearbeitet"
+      "id": "backup",
+      "file": "backup.png",
+      "width": 1620,
+      "height": 975,
+      "alt": "MPID-Backup: automatisches Sichern und Wiederherstellen, mit einem Beispielordner.",
+      "caption": "MPID-Backup: automatisches Sichern und Wiederherstellen, mit einem Beispielordner.",
+      "version": "1.8.0-beta.4"
     },
     {
       "id": "command-line",
       "file": "command-line.png",
-      "width": 612,
-      "height": 891,
+      "width": 582,
+      "height": 867,
       "alt": "Kommandozeilenhilfe mit Startoptionen und Beispielen.",
       "caption": "Kommandozeilenhilfe mit Startoptionen und Beispielen.",
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme"
+      "version": "1.8.0-beta.4"
     },
     {
       "id": "launcher-update",
       "file": "launcher-update.png",
-      "width": 750,
-      "height": 375,
+      "width": 720,
+      "height": 345,
       "alt": "Launcher Update Available: jetzt aktualisieren oder später.",
       "caption": "Launcher Update Available: jetzt aktualisieren oder später.",
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme"
+      "version": "1.8.0-beta.4"
+    },
+    {
+      "id": "update-progress",
+      "file": "update-progress.png",
+      "width": 1140,
+      "height": 894,
+      "version": "1.8.0-beta.4",
+      "alt": "Laufendes Spielupdate: Der Balken zeigt fertige Dateien und die geladene Datenmenge.",
+      "caption": "Laufendes Spielupdate: Der Balken zeigt fertige Dateien und die geladene Datenmenge."
     },
     {
       "id": "already-running",
       "file": "already-running.png",
-      "width": 780,
-      "height": 360,
+      "width": 750,
+      "height": 330,
       "alt": "Launch Control Active: eine Launcher-Instanz läuft bereits.",
       "caption": "Launch Control Active: eine Launcher-Instanz läuft bereits.",
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme"
+      "version": "1.8.0-beta.4"
     },
     {
       "id": "petrol",
@@ -1557,25 +1598,79 @@
       "height": 894,
       "alt": "Hauptansicht im Petrol-Theme.",
       "caption": "Hauptansicht im Petrol-Theme.",
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme"
+      "version": "1.8.0-beta.4"
+    },
+    {
+      "id": "crossfire-red",
+      "file": "launcher-crossfire-red.png",
+      "width": 1140,
+      "height": 894,
+      "version": "1.8.0-beta.4",
+      "alt": "Hauptansicht im Standard-Theme Crossfire Red.",
+      "caption": "Hauptansicht im Standard-Theme Crossfire Red."
     },
     {
       "id": "navigation-error",
       "file": "navigation-error.png",
-      "width": 840,
-      "height": 450,
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme",
+      "width": 810,
+      "height": 420,
       "alt": "Navigation Error: Der Launcher muss im EXE-Ordner der Installation liegen.",
-      "caption": "Navigation Error: Installationsverzeichnis korrigieren und erneut starten."
+      "caption": "Navigation Error: Installationsverzeichnis korrigieren und erneut starten.",
+      "version": "1.8.0-beta.4"
+    },
+    {
+      "id": "incomplete-update",
+      "file": "incomplete-update.png",
+      "width": 720,
+      "height": 390,
+      "version": "1.8.0-beta.4",
+      "alt": "Incomplete game update: Single Player trotzdem starten oder den Start abbrechen.",
+      "caption": "Incomplete game update: Single Player trotzdem starten oder den Start abbrechen."
     },
     {
       "id": "offline",
       "file": "launcher-offline.png",
       "width": 1140,
       "height": 894,
-      "credit": "Vom Projektinhaber bereitgestellte Aufnahme",
       "alt": "Offline-Ansicht: No connection to server mit Retry; Single Player verfügbar und Multiplayer deaktiviert.",
-      "caption": "Offline: Verbindung zum Server fehlt. Retry versucht die Verbindung erneut; Multiplayer ist deaktiviert."
+      "caption": "Offline: Verbindung zum Server fehlt. Retry versucht die Verbindung erneut; Multiplayer ist deaktiviert.",
+      "version": "1.8.0-beta.4"
+    },
+    {
+      "id": "connection-status",
+      "file": "connection-status.png",
+      "width": 1140,
+      "height": 260,
+      "version": "1.8.0-beta.4",
+      "alt": "Das Verbindungssymbol in der Titelleiste mit dem Text Connected to update server.",
+      "caption": "Das Verbindungssymbol in der Titelleiste mit dem Text Connected to update server."
+    },
+    {
+      "id": "network-diagnostics",
+      "file": "network-diagnostics.png",
+      "width": 960,
+      "height": 1089,
+      "version": "1.8.0-beta.4",
+      "alt": "Ergebnis der Netzwerkdiagnose mit Bericht und Copy Result.",
+      "caption": "Ergebnis der Netzwerkdiagnose mit Bericht und Copy Result."
+    },
+    {
+      "id": "linux-news",
+      "file": "linux-news.png",
+      "width": 760,
+      "height": 596,
+      "version": "1.8.0-beta.4",
+      "alt": "Launcher unter Linux mit geladener News-Seite, geöffnetem Bereich Singleplayer und den Schaltflächen Single Player und Multiplayer.",
+      "caption": "Der Launcher unter Linux mit Wine 11: Die News laufen über Wine Gecko."
+    },
+    {
+      "id": "linux-install-news",
+      "file": "linux-install-news.png",
+      "width": 760,
+      "height": 596,
+      "version": "1.8.0-beta.4",
+      "alt": "Hinweis Navigation Offline mit den Schaltflächen Install News View und Open News in Browser.",
+      "caption": "Fehlt Gecko, installierst du die News-Ansicht mit Install News View."
     }
   ],
   "history": {

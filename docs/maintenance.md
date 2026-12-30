@@ -14,7 +14,7 @@ Account instructions must distinguish importing, saving and activating. Notes ho
 
 ## Screenshots
 
-Store approved images under `assets/images/screenshots/`. Add matching DE/EN metadata in `launcherShots`, including filename, dimensions, caption and owner/source credit. Confirm versions rather than inferring them. Keep privacy edits clearly labeled. Never add original images exposing account IDs, installation keys, signatures or private backup paths. The Windows startup topic intentionally uses text instead of the supplied German-only screenshot.
+Store approved images under `assets/images/screenshots/`. Add matching DE/EN metadata in `launcherShots`, including filename, dimensions, caption and owner/source credit. Confirm versions rather than inferring them. Keep privacy edits clearly labeled. Never add original images exposing account IDs, installation keys, signatures or private backup paths. The current set was captured on 2026-12-30 with the published 1.8.0-beta.4 x86 build in an isolated Wine 11 session at 150% scaling: made-up accounts, a local stand-in for the update server and a recorded news page. The news area is therefore drawn by Wine Gecko instead of WebView2. Images show the launcher window only. The Windows startup topic intentionally uses text instead of the supplied German-only screenshot.
 
 ## History
 
