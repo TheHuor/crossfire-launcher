@@ -88,7 +88,7 @@
     "versionNote": "Anleitung für den aktuellen Installationsweg von Crossfire 2.0.1.",
     "reportFields": [
       "Launcher-Version:",
-      "Windows-Version:",
+      "Windows-Version (bei Linux: Distribution und Wine-Version):",
       "Zeitpunkt des Fehlers:",
       "Was passiert:",
       "Was ich erwartet habe:",
@@ -140,7 +140,7 @@
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
     "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
-    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.3/CrossfireGameLauncher-1.8.0-beta.3-win-x86.zip",
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.4/CrossfireGameLauncher-1.8.0-beta.4-win-x86.zip",
     "betaCodeSha256": "46bb5429812567f65d6be0a3adac93cb55781759f04afe0a6e047d824056abb7"
   },
   "pages": [
@@ -262,9 +262,10 @@
           "id": "beta-test",
           "heading": "Die Beta-Version testen",
           "paragraphs": [
-            "Launcher 1.8.0-beta.3 ist eine Vorabversion zum Testen. Gib unten deinen Beta-Code ein, lade CrossfireGameLauncher-1.8.0-beta.3-win-x86.zip herunter und entpacke sie mit 7-Zip; der Code ist das Passwort. Die Datei läuft auf 32- und 64-Bit-Windows.",
+            "Launcher 1.8.0-beta.4 ist eine Vorabversion zum Testen. Gib unten deinen Beta-Code ein, lade CrossfireGameLauncher-1.8.0-beta.4-win-x86.zip herunter und entpacke sie mit 7-Zip; der Code ist das Passwort. Die Datei läuft auf 32- und 64-Bit-Windows.",
             "Lege GameLauncher.exe in den EXE-Ordner deiner Crossfire-Installation, neben die vorhandene Freelancer.exe, und starte sie von dort. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert. Einstellungen, Accounts und Logs werden gemeinsam genutzt.",
-            "Zurück zum regulären Launcher: Starte Freelancer.exe wie gewohnt und lösche GameLauncher.exe. Melde Probleme mit der Beta im SWAT-Forum und hänge ein Support-Paket an."
+            "Zurück zum regulären Launcher: Starte Freelancer.exe wie gewohnt und lösche GameLauncher.exe. Melde Probleme mit der Beta im SWAT-Forum und hänge ein Support-Paket an.",
+            "Du spielst unter Linux? Die Seite „Launcher unter Linux“ beschreibt den Start mit Wine oder Lutris."
           ]
         }
       ],
@@ -747,6 +748,80 @@
           ]
         }
       ]
+    },
+    {
+      "id": "linux",
+      "title": "Launcher unter Linux",
+      "summary": "Den Launcher mit Wine, Lutris oder Proton nutzen und bekannte Probleme lösen.",
+      "keywords": [
+        "linux",
+        "wine",
+        "lutris",
+        "proton",
+        "gecko",
+        "schatten",
+        "schrift",
+        "schriftart",
+        "news",
+        "wayland",
+        "ubuntu",
+        "arch",
+        "steam deck"
+      ],
+      "sections": [
+        {
+          "id": "linux-requirements",
+          "heading": "Was du brauchst",
+          "paragraphs": [
+            "Der Launcher ist ein Windows-Programm und läuft unter Linux über Wine, zum Beispiel mit Lutris. Linux wird nicht offiziell unterstützt. Die Verbesserungen auf dieser Seite sind ab Launcher 1.8.0-beta.4 enthalten.",
+            "Verwende Wine 10 oder neuer. Geprüft wurde der Launcher mit Wine 10, Wine 11 und GE-Proton 11 unter Ubuntu 24.04 mit X11. Wayland, KDE und GNOME sind noch nicht geprüft.",
+            "Starte den Launcher im selben Wine-Prefix, in dem Freelancer und Crossfire installiert sind. Er muss wie unter Windows im EXE-Ordner der Crossfire-Installation liegen."
+          ]
+        },
+        {
+          "id": "linux-beta",
+          "heading": "Die Beta unter Linux testen",
+          "paragraphs": [
+            "Lade die Beta mit deinem Beta-Code herunter und entpacke sie mit 7-Zip oder einem anderen Programm, das AES-verschlüsselte ZIP-Dateien öffnen kann. Der Code ist das Passwort.",
+            "Lege GameLauncher.exe neben die vorhandene Freelancer.exe in den EXE-Ordner. Trage in Lutris in der Konfiguration des Spiels GameLauncher.exe als ausführbare Datei ein. Für den regulären Launcher trägst du dort wieder Freelancer.exe ein."
+          ]
+        },
+        {
+          "id": "linux-news",
+          "heading": "Die News-Ansicht bleibt leer",
+          "paragraphs": [
+            "Unter Linux zeigt der Launcher die News über Wine Gecko, die Browser-Komponente von Wine. WebView2 brauchst du dafür nicht; es kann unter Wine leer bleiben oder einfrieren.",
+            "Erscheint Navigation Offline mit der Schaltfläche Install News View, fehlt Gecko. Die Schaltfläche lässt Wine die Komponente herunterladen und installieren (etwa 55 MB). Danach erscheinen die News ohne Neustart.",
+            "Klappt das nicht, prüfe, ob mshtml in der Wine-Konfiguration oder in WINEDLLOVERRIDES deaktiviert ist. Open News in Browser öffnet die News in deinem normalen Browser. Updates, Accounts und der Spielstart funktionieren auch ohne News-Ansicht.",
+            "Mit Wine 9 oder älter lassen sich die News nicht im Launcher anzeigen. Der Launcher weist darauf hin und bietet den Browser an."
+          ]
+        },
+        {
+          "id": "linux-display",
+          "heading": "Schatten und Schriften",
+          "paragraphs": [
+            "Der Launcher hat einen Schatten, wenn die Transparenzeffekte (Compositing) deines Desktops eingeschaltet sind. Ohne sie gibt es keinen Schatten, und die Leiste mit Single Player und Multiplayer hat einen festen Hintergrund. In Version 1.7.7 konnte der Schatten über anderen Programmen liegen bleiben; das ist ab 1.8.0-beta.4 behoben.",
+            "Die Schrift Crossfire installiert der Launcher aus dem Spielordner. Die Schrift Agency FB stammt aus der originalen Freelancer-Installation. Fehlt sie, weil du nur den Spielordner kopiert hast, führe das Freelancer-Setup im selben Prefix aus. Ohne sie verwendet der Launcher eine Ersatzschrift und bleibt voll bedienbar."
+          ]
+        },
+        {
+          "id": "linux-updates",
+          "heading": "Updates und verlinkte Ordner",
+          "paragraphs": [
+            "Ab 1.8.0-beta.4 funktionieren Spielupdates auch, wenn der Spielordner oder ein Ordner darin, etwa DATA, ein Link oder ein eingehängtes Laufwerk ist. Ältere Versionen konnten das ganze Update ablehnen.",
+            "Die Anzeige nennt jetzt auch die geladenen MB, sodass du bei großen Dateien den Fortschritt siehst. Unter Wine dauern Prüfung und Download vieler kleiner Dateien länger als unter Windows."
+          ]
+        },
+        {
+          "id": "linux-report",
+          "heading": "Ein Linux-Problem melden",
+          "paragraphs": [
+            "Erstelle unter Log → Support Package... ein Support-Paket und hänge es an deinen Beitrag im SWAT-Forum an. Es nennt auch die Wine-Version.",
+            "Schreibe dazu: Launcher-Version, Wine- oder Proton-Version, Installationsweg (zum Beispiel Lutris), Distribution, Desktop-Umgebung, X11 oder Wayland sowie Grafikkarte und Treiber."
+          ]
+        }
+      ],
+      "source": "project"
     }
   ],
   "onboardingSteps": [
@@ -898,6 +973,10 @@
         {
           "label": "Keine Verbindung / Offline",
           "nextId": "connection"
+        },
+        {
+          "label": "Ich nutze Linux oder Wine",
+          "nextId": "linux-help"
         }
       ],
       "articleIds": []
@@ -1069,9 +1148,23 @@
       "articleIds": [
         "windows-startup"
       ]
+    },
+    {
+      "id": "linux-help",
+      "title": "Launcher unter Linux",
+      "body": "Verwende Wine 10 oder neuer und starte den Launcher aus dem EXE-Ordner im Prefix deiner Crossfire-Installation. Bleiben die News leer, hilft Install News View oder Open News in Browser. Updates in verlinkten Ordnern funktionieren ab 1.8.0-beta.4. Die Anleitung erklärt auch Schatten und Schriften.",
+      "choices": [
+        {
+          "label": "Das Problem bleibt bestehen",
+          "nextId": "diagnose"
+        }
+      ],
+      "articleIds": [
+        "linux"
+      ]
     }
   ],
-  "reportTemplate": "Launcher-Version:\nBitte ergänzen\n\nWindows-Version:\nBitte ergänzen\n\nZeitpunkt des Fehlers:\nBitte ergänzen\n\nWas passiert:\nBitte ergänzen\n\nWas ich erwartet habe:\nBitte ergänzen\n\nWas du vor dem Fehler gemacht hast:\nBitte ergänzen\n\nBereits geprüft:\nBitte ergänzen\n\nSupport-Paket angehängt: ja / nein\nBitte ergänzen",
+  "reportTemplate": "Launcher-Version:\nBitte ergänzen\n\nWindows-Version (bei Linux: Distribution und Wine-Version):\nBitte ergänzen\n\nZeitpunkt des Fehlers:\nBitte ergänzen\n\nWas passiert:\nBitte ergänzen\n\nWas ich erwartet habe:\nBitte ergänzen\n\nWas du vor dem Fehler gemacht hast:\nBitte ergänzen\n\nBereits geprüft:\nBitte ergänzen\n\nSupport-Paket angehängt: ja / nein\nBitte ergänzen",
   "featurePages": [
     {
       "id": "updates",
@@ -1335,6 +1428,35 @@
           "body": "Öffne die Windows-Eingabeaufforderung im EXE-Ordner und ergänze das Argument hinter dem Launcher-Dateinamen. Für PowerShell nutze die gesonderten Beispiele unten."
         }
       ]
+    },
+    {
+      "id": "linux",
+      "icon": "player-play",
+      "relatedIds": [
+        "updates",
+        "offline",
+        "support-package"
+      ],
+      "shots": [],
+      "workflowTitle": "Unter Linux loslegen",
+      "steps": [
+        {
+          "title": "Wine-Version prüfen",
+          "body": "Wähle in Lutris oder deinem Startprogramm Wine 10 oder neuer. GE-Proton 11 wurde ebenfalls geprüft."
+        },
+        {
+          "title": "Launcher im Spiel-Prefix starten",
+          "body": "Starte den Launcher aus dem EXE-Ordner und im selben Prefix, in dem Crossfire installiert ist."
+        },
+        {
+          "title": "News-Ansicht einrichten",
+          "body": "Klicke auf Install News View, falls die Schaltfläche erscheint. Wine lädt dann Gecko herunter."
+        },
+        {
+          "title": "Rückmeldung geben",
+          "body": "Hilf mit: Berichte im SWAT-Forum, was funktioniert und was nicht, und hänge ein Support-Paket an."
+        }
+      ]
     }
   ],
   "launcherShots": [
@@ -1459,17 +1581,20 @@
   "history": {
     "entries": [
       {
-        "version": "1.8.0-beta.3",
-        "date": "2026-12-26",
+        "version": "1.8.0-beta.4",
+        "date": "2026-12-30",
         "prerelease": true,
         "relatedIds": [
           "updates",
           "settings",
-          "offline"
+          "offline",
+          "linux"
         ],
-        "title": "Beta: Updates sicherer, Verbindung sichtbar",
+        "title": "Beta: Linux, sichere Updates, sichtbare Verbindung",
         "notes": [
           "Diese Vorabversion ist zum Testen gedacht. Den Beta-Code für den Download bekommst du auf Anfrage vom Crossfire-Launcher-Team; er ist auch das Passwort der ZIP-Datei. Lege GameLauncher.exe neben Freelancer.exe in den EXE-Ordner. Dein regulärer Launcher bleibt unverändert und wird nicht automatisch auf die Beta aktualisiert.",
+          "Beta 4, Linux: Unter Wine 10 oder neuer zeigt der Launcher die News ohne WebView2. Der Schatten bleibt nicht mehr über anderen Programmen liegen, Fenster öffnen sich mittig, und die Crossfire-Schrift wird bei Bedarf installiert. Mehr dazu unter „Launcher unter Linux“.",
+          "Beta 4, Updates: Spielupdates funktionieren auch, wenn der Spielordner oder ein Ordner darin ein Link oder eingehängtes Laufwerk ist. Der Fortschritt nennt zusätzlich die geladenen MB und wirkt bei großen Dateien nicht mehr eingefroren.",
           "Beta 3: Bricht eine HTTP/2-Verbindung weg, wechselt der Launcher auf HTTP/1.1 und lädt nach kurzer Wartezeit weiter, ohne die bisherige Pause von 15 Sekunden. Beim Update-Server meldet er sich jetzt mit seiner echten Versionsnummer.",
           "Beta 2: Bricht ein Download ab, nachdem der Server schon geantwortet hat, nennt das Log jetzt die Cloudflare Ray ID dieser Antwort. Damit kann der Server-Admin den Abbruch nachschlagen. Die Logzeile zum Update-Start beschreibt die tatsächliche Zahl paralleler Downloads.",
           "Spielupdates ersetzen eine Datei erst, wenn ihr Ersatz vollständig heruntergeladen und geprüft ist. Wird ein Update nicht fertig, bleibt Multiplayer gesperrt – auch nach einem Neustart –, bis ein Update online abgeschlossen ist. Single Player bleibt nach einer Warnung möglich.",
