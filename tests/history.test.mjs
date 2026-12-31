@@ -14,7 +14,7 @@ test('player chronicle is bilingual, ordered and renders every documented entry'
  assert.deepEqual(shape(contents[0]),shape(contents[1]));
  for(const c of contents){
   const entries=c.history.entries;
-  assert.equal(entries[0].version,'1.8.0-beta.5');assert.equal(entries.at(-1).version,'0.9.1');
+  assert.equal(entries[0].version,'1.8.0');assert.equal(entries.at(-1).version,'0.9.1');
   assert.ok(entries.length>=10);
   const html=renderPage(c,'history','../../');
   for(const [index,v]of entries.entries()){
@@ -27,17 +27,18 @@ test('player chronicle is bilingual, ordered and renders every documented entry'
   assert.match(html,/history\/#[^"]+/);
  }
 });
-test('pre-release entries are marked and link to the beta download in both languages',async()=>{
+test('the current release offers the protected download in both languages',async()=>{
  for(const l of ['de','en']){
   const c=JSON.parse(await readFile(new URL('../content/'+l+'.json',import.meta.url),'utf8'));
-  const beta=c.history.entries.filter(v=>v.prerelease);
-  assert.ok(beta.length>=1);
-  assert.match(c.links.beta,/^https:\/\/github\.com\/TheHuor\/crossfire-launcher\/releases\/download\/v\d+\.\d+\.\d+-[^/]+\/[^/]+-win-x86\.zip$/);
+  const offered=c.history.entries.filter(v=>v.download);
+  assert.equal(offered.length,1);assert.equal(offered[0],c.history.entries[0]);
+  assert.ok(c.links.beta.includes(`/v${offered[0].version}/`));
+  assert.match(c.links.beta,/^https:\/\/github\.com\/TheHuor\/crossfire-launcher\/releases\/download\/v\d+\.\d+\.\d+(?:-[^/]+)?\/[^/]+-win-x86\.zip$/);
   const html=renderPage(c,'history','../../');
-  assert.ok(html.includes('release-badge-beta'));
+  assert.equal(html.includes('release-badge-beta'),Boolean(offered[0].prerelease));
   assert.ok(html.includes('data-href="'+c.links.beta+'"'));
   assert.ok(!html.includes(' href="'+c.links.beta+'"'));
-  assert.equal(html.split('release-download').length-1,beta.length);
+  assert.equal(html.split('release-download').length-1,offered.length);
   const updates=c.articles.find(a=>a.id==='updates');
   assert.ok(updates.sections.some(s=>s.id==='beta-test'));
   assert.ok(renderPage(c,'guide','../').includes('data-href="'+c.links.beta+'"'));

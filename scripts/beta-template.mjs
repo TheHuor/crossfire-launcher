@@ -1,4 +1,4 @@
-// Shared markup for the beta download gate (history entry, guide and feature page).
+// Shared markup for the download gate (history entry, guide and feature page).
 // Without JavaScript only the hint is shown; the direct link is revealed by
 // assets/js/beta.mjs after a matching code.
 export function renderBetaGate(c,{e,icon},idSuffix){

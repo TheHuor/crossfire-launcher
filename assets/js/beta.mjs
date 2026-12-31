@@ -1,4 +1,4 @@
-// Beta download gate. The code testers receive is also the password of the
+// Download gate. The code players receive is also the password of the
 // AES-encrypted ZIP, so the real protection is the encryption; this gate only
 // keeps the direct link out of sight until a matching code is entered. The page
 // stores the SHA-256 of the code, never the code itself.

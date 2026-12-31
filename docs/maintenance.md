@@ -20,7 +20,7 @@ Store approved images under `assets/images/screenshots/`. Add matching DE/EN met
 
 Update `history.entries` in both languages, newest version first, with matching versions, ISO dates and `relatedIds`. Summarize practical launcher/player changes, not raw developer logs. Avoid attributing game content to launcher updates or applying measured performance gains universally.
 
-Verify the changelog and the actual release tag. Where the changelog lacks an entry, review the commits included in the tag and record the source in `docs/content/launcher-history-source.md`. Exclude later commits and internal-only changes. A tag date is not independently verified publication time. Update the expected newest version in `tests/history.test.mjs` when adding a release.
+Verify the changelog and the actual release tag. Where the changelog lacks an entry, review the commits included in the tag and record the source in `docs/content/launcher-history-source.md`. Exclude later commits and internal-only changes. A tag date is not independently verified publication time. Update the expected newest version in `tests/history.test.mjs` when adding a release. Set `download: true` on the one entry whose ZIP `links.beta` points to, and `prerelease: true` for a beta badge.
 
 ## Evidence
 
