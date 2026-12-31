@@ -123,10 +123,10 @@
     "historyScope": "This history covers the launcher. Changes to missions, ships or Multiplayer game content belong to Crossfire game updates.",
     "historyLink": "Explore launcher history",
     "historyBeta": "Beta",
-    "historyBetaDownload": "Download the beta (x86 ZIP)",
-    "betaCodeLabel": "Beta code",
+    "historyBetaDownload": "Download the launcher (x86 ZIP)",
+    "betaCodeLabel": "Download code",
     "betaCodeButton": "Check code",
-    "betaCodeHint": "The download is protected by a beta code. Ask the Crossfire launcher team for the code. It is also the password of the ZIP file: extract it with 7-Zip and enter the code exactly as you received it. Windows Explorer cannot open this ZIP.",
+    "betaCodeHint": "The download is protected by a code. Ask the Crossfire launcher team for the code. It is also the password of the ZIP file: extract it with 7-Zip and enter the code exactly as you received it. Windows Explorer cannot open this ZIP. Codes from the beta are no longer valid.",
     "betaCodeOk": "Code confirmed. The download is unlocked.",
     "betaCodeWrong": "The code is not correct. Check the spelling.",
     "betaCodeUnavailable": "Your browser cannot check the code. Open the page in a current browser.",
@@ -140,8 +140,8 @@
     "project": "https://github.com/TheHuor/crossfire-launcher",
     "microsoftSmartScreen": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
     "microsoftUac": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/",
-    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0-beta.5/CrossfireGameLauncher-1.8.0-beta.5-win-x86.zip",
-    "betaCodeSha256": "46bb5429812567f65d6be0a3adac93cb55781759f04afe0a6e047d824056abb7"
+    "beta": "https://github.com/TheHuor/crossfire-launcher/releases/download/v1.8.0/CrossfireGameLauncher-1.8.0-win-x86.zip",
+    "betaCodeSha256": "bcce70715b419de6445c23d1a24b35efd4ab0bbec53c5cfe0ac4016712f8b09a"
   },
   "pages": [
     "home",
@@ -205,7 +205,7 @@
         "download",
         "aktualisieren",
         "beta",
-        "pre-release",
+        "1.8.0",
         "incomplete",
         "multiplayer blocked"
       ],
@@ -255,16 +255,16 @@
           "paragraphs": [
             "From launcher 1.8.0, a game update replaces a file only after its replacement has been downloaded completely and checked. If an update stops or files are missing, the launcher remembers it.",
             "Multiplayer then stays blocked, also after a restart, until an update completes online. Otherwise the game server could flag a partly updated game as modified.",
-            "You can still start Single Player: confirm Play Single Player Anyway. Cancel Launch stops the start. The confirmation applies to that one start only."
+            "You can still start Single Player: confirm Play Single Player Anyway. Abort Launch stops the start. The confirmation applies to that one start only."
           ]
         },
         {
           "id": "beta-test",
-          "heading": "Test the beta version",
+          "heading": "Download launcher 1.8.0",
           "paragraphs": [
-            "Launcher 1.8.0-beta.5 is a pre-release for testing. Enter your beta code below, download CrossfireGameLauncher-1.8.0-beta.5-win-x86.zip and extract it with 7-Zip; the code is the password. The file runs on 32-bit and 64-bit Windows.",
-            "Place GameLauncher.exe in the EXE folder of your Crossfire installation, next to the existing Freelancer.exe, and start it from there. Your regular launcher stays unchanged and is not updated to the beta automatically. Settings, accounts and logs are shared.",
-            "To go back to the regular launcher, start Freelancer.exe as usual and delete GameLauncher.exe. Report problems with the beta in the SWAT forum and attach a support package.",
+            "Enter your download code below, download CrossfireGameLauncher-1.8.0-win-x86.zip and extract it with 7-Zip; the code is the password. The file runs on 32-bit and 64-bit Windows.",
+            "Place GameLauncher.exe in the EXE folder of your Crossfire installation, next to the existing Freelancer.exe, and start it from there. You can replace a GameLauncher.exe from the beta. Your previous launcher stays unchanged; settings, accounts and logs are shared.",
+            "To go back to the previous launcher, start Freelancer.exe as usual and delete GameLauncher.exe. Report problems in the SWAT forum and attach a support package.",
             "Playing on Linux? The page “Launcher on Linux” describes how to start it with Wine or Lutris."
           ]
         }
@@ -769,24 +769,24 @@
           "id": "linux-requirements",
           "heading": "What you need",
           "paragraphs": [
-            "The launcher is a Windows program and runs on Linux through Wine, for example with Lutris. Linux is not officially supported. The improvements on this page are included from launcher 1.8.0-beta.4.",
+            "The launcher is a Windows program and runs on Linux through Wine, for example with Lutris. Linux is not officially supported. The improvements on this page are included from launcher 1.8.0.",
             "Use Wine 10 or later. The launcher was checked with Wine 10, Wine 11 and GE-Proton 11 on Ubuntu 24.04 with X11. Wayland, KDE and GNOME have not been checked yet.",
             "Start the launcher in the same Wine prefix in which Freelancer and Crossfire are installed. As on Windows, it must be in the EXE folder of the Crossfire installation."
           ]
         },
         {
           "id": "linux-beta",
-          "heading": "Test the beta on Linux",
+          "heading": "Set up the launcher on Linux",
           "paragraphs": [
-            "Download the beta with your beta code and extract it with 7-Zip or another program that can open AES-encrypted ZIP files. The code is the password.",
-            "Place GameLauncher.exe next to the existing Freelancer.exe in the EXE folder. In Lutris, set GameLauncher.exe as the executable in the configuration of the game. To return to the regular launcher, set Freelancer.exe there again."
+            "Download the launcher with your download code and extract it with 7-Zip or another program that can open AES-encrypted ZIP files. The code is the password.",
+            "Place GameLauncher.exe next to the existing Freelancer.exe in the EXE folder. In Lutris, set GameLauncher.exe as the executable in the configuration of the game. To return to the previous launcher, set Freelancer.exe there again."
           ]
         },
         {
           "id": "linux-news",
           "heading": "The news view stays empty",
           "paragraphs": [
-            "On Linux the launcher shows the news through Wine Gecko, the browser component of Wine. You do not need WebView2 for this; under Wine it can flicker, stay blank or freeze. From 1.8.0-beta.5 the launcher uses it there only if Gecko is missing.",
+            "On Linux the launcher shows the news through Wine Gecko, the browser component of Wine. You do not need WebView2 for this; under Wine it can flicker, stay blank or freeze. From 1.8.0 the launcher uses it there only if Gecko is missing.",
             "If Navigation Offline appears with the button Install News View, Gecko is missing. The button lets Wine download and install it (about 55 MB). The news then appear without a restart.",
             "If that does not work, check whether mshtml is disabled in the Wine configuration or in WINEDLLOVERRIDES. Open News in Browser opens the news in your normal browser. Updates, accounts and starting the game also work without the news view.",
             "With Wine 9 or older the news cannot be shown in the launcher. The launcher says so and offers the browser instead."
@@ -796,7 +796,7 @@
           "id": "linux-display",
           "heading": "Shadow and fonts",
           "paragraphs": [
-            "The launcher has a shadow if the transparency effects (compositing) of your desktop are switched on. Without them there is no shadow, and the bar with Single Player and Multiplayer has a solid background. In version 1.7.7 the shadow could stay on top of other programs; this is fixed from 1.8.0-beta.4.",
+            "On Linux the launcher windows have no shadow from version 1.8.0. In older versions it stayed on top of other programs or became a black frame. The bar with Single Player and Multiplayer is translucent if the transparency effects (compositing) of your desktop are switched on; otherwise it has a solid background.",
             "The launcher installs the Crossfire font from the game folder. The Agency FB font comes from the original Freelancer installation. If it is missing because you copied only the game folder, run the Freelancer setup in the same prefix. Without it the launcher uses a replacement font and remains fully usable."
           ]
         },
@@ -804,7 +804,7 @@
           "id": "linux-updates",
           "heading": "Updates and linked folders",
           "paragraphs": [
-            "From 1.8.0-beta.4, game updates also work if the game folder or a folder inside it, such as DATA, is a link or a mounted drive. Older versions could reject the whole update.",
+            "From 1.8.0, game updates also work if the game folder or a folder inside it, such as DATA, is a link or a mounted drive. Older versions could reject the whole update.",
             "The display now also names the downloaded MB, so you can see progress on large files. Under Wine, checking and downloading many small files takes longer than on Windows."
           ]
         },
@@ -1148,7 +1148,7 @@
     {
       "id": "linux-help",
       "title": "Launcher on Linux",
-      "body": "Use Wine 10 or later and start the launcher from the EXE folder in the prefix of your Crossfire installation. If the news stay empty, Install News View or Open News in Browser helps. Updates in linked folders work from 1.8.0-beta.4. The guide also explains the shadow and fonts.",
+      "body": "Use Wine 10 or later and start the launcher from the EXE folder in the prefix of your Crossfire installation. If the news stay empty, Install News View or Open News in Browser helps. Updates in linked folders work from 1.8.0. The guide also explains the shadow and fonts.",
       "choices": [
         {
           "label": "The problem persists",
@@ -1672,28 +1672,27 @@
   "history": {
     "entries": [
       {
-        "version": "1.8.0-beta.5",
-        "date": "2026-12-30",
-        "prerelease": true,
+        "version": "1.8.0",
+        "date": "2026-12-31",
+        "download": true,
         "relatedIds": [
           "updates",
           "settings",
           "offline",
           "linux"
         ],
-        "title": "Beta: Linux, safer updates, visible connection",
+        "title": "Safer updates, visible connection, Linux",
         "notes": [
-          "This pre-release is meant for testing. Ask the Crossfire launcher team for the beta code; it is also the password of the ZIP file. Place GameLauncher.exe next to Freelancer.exe in the EXE folder. Your regular launcher stays unchanged and is not updated to the beta automatically.",
-          "Beta 5, Linux: if WebView2 is installed in the Wine prefix, the launcher still shows the news through Wine Gecko. This should fix the flickering news page under Proton. The shadow no longer stays as a black frame around a window.",
-          "Beta 4, Linux: with Wine 10 or later the launcher shows the news without WebView2. The shadow no longer stays on top of other programs, windows open centered, and the Crossfire font is installed if needed. See “Launcher on Linux”.",
-          "Beta 4, updates: game updates also work if the game folder or a folder inside it is a link or a mounted drive. The progress also names the downloaded MB and no longer seems frozen on large files.",
-          "Beta 3: when an HTTP/2 connection breaks, the launcher switches to HTTP/1.1 and continues after a short wait, without the former 15-second pause. It now identifies itself to the update server with its real version number.",
-          "Beta 2: when a download breaks off after the server has already answered, the log now names the Cloudflare Ray ID of that response, so the server administrator can look it up. The log line at the start of an update states the real number of parallel downloads.",
+          "Ask the Crossfire launcher team for the download code; it is also the password of the ZIP file. Place GameLauncher.exe next to Freelancer.exe in the EXE folder. If you used the beta, replace the existing GameLauncher.exe; settings and accounts are kept.",
           "Game updates replace a file only after its replacement has been downloaded completely and checked. If an update does not finish, Multiplayer stays blocked – also after a restart – until an update completes online. Single Player remains available after a warning.",
           "An icon in the title bar shows the update server state: connected, unstable, busy, restricted or offline. Hover over it to see the text.",
           "Settings has a new Network tab: connection mode Automatic or Compatibility mode, and Run Network Diagnostics, a one-time check of the update server with a copyable result for support.",
-          "Downloads adapt: the launcher starts with three files at a time, rises to six and slows down automatically on errors or server load. Cloudflare security checks are recognized and not bypassed.",
-          "The launcher now installs its own updates – with verification, backups and rollback on errors. Tooltips match the dark launcher design and grow with the UI scale."
+          "Downloads adapt: the launcher starts with three files at a time, rises to six and slows down automatically on errors or server load. When an HTTP/2 connection breaks, it switches to HTTP/1.1. Cloudflare security checks are recognized and not bypassed.",
+          "The progress also names the downloaded MB and no longer seems frozen on large files. Game updates also work if the game folder or a folder inside it is a link or a mounted drive.",
+          "The button next to the progress now names what it stops, for example Skip Scan, Abort Update or Eject & Quit Game. Previously it read Cancel Update even while the game was running.",
+          "A network failure no longer closes the running game. The launcher also notices a lost connection on PCs with virtual network adapters and reconnects while the game keeps running.",
+          "The launcher now installs its own updates – with verification, backups and rollback on errors. Tooltips match the dark launcher design and grow with the UI scale.",
+          "Linux: with Wine 10 or later the launcher shows the news without WebView2. Windows open centered, and the Crossfire font is installed if needed. Under Wine the windows no longer have a shadow, because it stayed on top of other programs or became a black frame. See “Launcher on Linux”."
         ]
       },
       {
